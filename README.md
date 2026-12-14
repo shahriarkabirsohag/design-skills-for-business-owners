@@ -1,11 +1,11 @@
-# Design Skills for Business Owners 🎨
+# Claude Design Skills for Business Owners 🎨
 
-Five small, practical **AI skills** that help business owners check and
+Five small, practical **Claude AI skills** that help business owners check and
 improve their own websites — in plain language, no agency jargon.
 
-Each skill is a `SKILL.md` file you can give to an AI assistant
-(Claude, ChatGPT, Gemini or similar). The AI then reviews or plans
-your page following that skill's checklist.
+Each skill is a `SKILL.md` file in Claude's skill format
+(`name` + `description` frontmatter). Give it to Claude and Claude then
+reviews or plans your page following that skill's checklist.
 
 ## The skills
 
@@ -17,11 +17,15 @@ your page following that skill's checklist.
 | 4 | [Redesign Without Losing Rankings](04-redesign-without-losing-rankings/SKILL.md) | Redesign safely, keep your Google traffic |
 | 5 | [AI-Search-Ready Design](05-ai-search-ready-design/SKILL.md) | Help Google and AI assistants understand and recommend your business |
 
-## How to use
+## How to use with Claude
 
-1. Open a skill file above and copy its contents.
-2. Paste it into your AI assistant with your website address.
-3. Ask: *"Run this skill on my homepage and give me the top 3 fixes."*
+**Claude Code:** copy a skill folder into `~/.claude/skills/`
+(for example `~/.claude/skills/homepage-trust-audit/SKILL.md`),
+then ask Claude to run it on your website.
+
+**Claude.ai chat:** open a skill file above, copy its contents, paste it
+into Claude with your website address, and ask:
+*"Run this skill on my homepage and give me the top 3 fixes."*
 
 ## About the author
 
