@@ -1,31 +1,34 @@
-# Claude Design Skills for Business Owners 🎨
+# Claude Skill: Elementor Native Website Builder 🎨
 
-Five small, practical **Claude AI skills** that help business owners check and
-improve their own websites — in plain language, no agency jargon.
+A **Claude AI skill** that builds a complete WordPress website using only
+**Elementor native widgets** — fully responsive on desktop, tablet and
+mobile, with **no custom code** and **no third-party add-on widgets**.
 
-Each skill is a `SKILL.md` file in Claude's skill format
-(`name` + `description` frontmatter). Give it to Claude and Claude then
-reviews or plans your page following that skill's checklist.
+Claude selects and places **section-relevant images itself**, styles every
+section at all three device widths, and delivers a finished page — the user
+does not need to place images or fix mobile layout afterwards.
 
-## The skills
+## The skill
 
-| # | Skill | What it does |
-|---|-------|--------------|
-| 1 | [Homepage Trust Audit](01-homepage-trust-audit/SKILL.md) | The 5-second test: what you do, where you serve, proof, contact |
-| 2 | [Mobile Call-Ready Design](02-mobile-call-ready-design/SKILL.md) | One-tap calling and booking from phones |
-| 3 | [Landing Page Design](03-landing-page-design/SKILL.md) | One page, one offer, one action |
-| 4 | [Redesign Without Losing Rankings](04-redesign-without-losing-rankings/SKILL.md) | Redesign safely, keep your Google traffic |
-| 5 | [AI-Search-Ready Design](05-ai-search-ready-design/SKILL.md) | Help Google and AI assistants understand and recommend your business |
+👉 **[Elementor Native Website Builder](elementor-native-website-builder/SKILL.md)**
+
+It covers:
+- Native-widget-only rules (no HTML widget, no custom CSS/JS, no add-ons)
+- Global design system: colors, fonts, container, spacing, buttons
+- Full homepage structure with section recipes (hero, services, about,
+  process, gallery, testimonials, FAQ, CTA, contact, footer)
+- Image selection and placement by Claude, with realism and alt-text checks
+- Deliberate desktop / tablet / mobile settings for every section
+- SEO basics and a final quality checklist
 
 ## How to use with Claude
 
-**Claude Code:** copy a skill folder into `~/.claude/skills/`
-(for example `~/.claude/skills/homepage-trust-audit/SKILL.md`),
-then ask Claude to run it on your website.
+**Claude Code:** copy the `elementor-native-website-builder` folder into
+`~/.claude/skills/`, then ask Claude to build your website.
 
-**Claude.ai chat:** open a skill file above, copy its contents, paste it
-into Claude with your website address, and ask:
-*"Run this skill on my homepage and give me the top 3 fixes."*
+**Claude.ai chat:** open the skill file, copy its contents, paste it into
+Claude with your business details, and ask:
+*"Build my business website following this skill."*
 
 ## About the author
 
@@ -33,15 +36,6 @@ into Claude with your website address, and ask:
 SEO SERVICE CARE. Website design 80%, SEO 20%.
 [LinkedIn](https://www.linkedin.com/in/shahriar-kabir-sohag) ·
 [YouTube: SiteGrow Tips](https://www.youtube.com/@SiteGrowTips)
-
-## Credits
-
-Design principles collected from public GitHub skills and rewritten for
-local business websites — no source text copied:
-[Nutlope/hallmark](https://github.com/Nutlope/hallmark) (MIT),
-[heydamir/unslop](https://github.com/heydamir/unslop) (CC BY 4.0),
-[xiaopu-ai/web-design](https://github.com/xiaopu-ai/web-design) (MIT),
-[rampstackco/claude-skills](https://github.com/rampstackco/claude-skills) (MIT).
 
 ## Licence
 
