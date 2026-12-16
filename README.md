@@ -1,34 +1,26 @@
-# Claude Skill: Elementor Native Website Builder 🎨
+# Claude Skills for Business Owners 🎨
 
-A **Claude AI skill** that builds a complete WordPress website using only
-**Elementor native widgets** — fully responsive on desktop, tablet and
-mobile, with **no custom code** and **no third-party add-on widgets**.
+Free **Claude AI skills** by a WordPress website designer, made for
+business owners — practical, no jargon, no custom code.
 
-Claude selects and places **section-relevant images itself**, styles every
-section at all three device widths, and delivers a finished page — the user
-does not need to place images or fix mobile layout afterwards.
-
-## The skill
+## The skills
 
 👉 **[Elementor Native Website Builder](elementor-native-website-builder/SKILL.md)**
-
-It covers:
-- Native-widget-only rules (no HTML widget, no custom CSS/JS, no add-ons)
-- Global design system: colors, fonts, container, spacing, buttons
-- Full homepage structure with section recipes (hero, services, about,
-  process, gallery, testimonials, FAQ, CTA, contact, footer)
-- Image selection and placement by Claude, with realism and alt-text checks
-- Deliberate desktop / tablet / mobile settings for every section
-- SEO basics and a final quality checklist
+— builds a complete WordPress website using only Elementor native widgets,
+fully responsive on desktop, tablet and mobile, with no custom code and no
+third-party add-on widgets. Claude selects and places section-relevant
+images itself and styles every section at all three device widths.
+**Updated:** all body text stays above 16px so everyone from elderly
+visitors to young readers can read comfortably, heading sizes stay free,
+and color combinations are eye-comfortable — never harsh or irritating.
 
 ## How to use with Claude
 
-**Claude Code:** copy the `elementor-native-website-builder` folder into
-`~/.claude/skills/`, then ask Claude to build your website.
+**Claude Code:** copy the skill folder into `~/.claude/skills/`, then ask
+Claude to build your website.
 
 **Claude.ai chat:** open the skill file, copy its contents, paste it into
-Claude with your business details, and ask:
-*"Build my business website following this skill."*
+Claude with your business details, and ask Claude to follow the skill.
 
 ## About the author
 

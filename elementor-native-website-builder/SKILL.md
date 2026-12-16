@@ -1,6 +1,6 @@
 ---
 name: elementor-native-website-builder
-description: Build a complete, fully responsive WordPress website with Claude using only Elementor native widgets — no custom code, no HTML widget, no third-party add-on widgets. Claude selects and places section-relevant images itself, styles every section for desktop, tablet and mobile, and delivers a finished page the user does not need to fix. Use when the user asks to build, design or rebuild a WordPress/Elementor website, homepage, landing page or business site.
+description: Build a complete, fully responsive WordPress website with Claude using only Elementor native widgets — no custom code, no HTML widget, no third-party add-on widgets. Claude selects and places section-relevant images itself, keeps all body text above 16px so everyone from elderly visitors to young readers can read comfortably, uses eye-comfortable color combinations that never strain or irritate, styles every section for desktop, tablet and mobile, and delivers a finished page the user does not need to fix. Use when the user asks to build, design or rebuild a WordPress/Elementor website, homepage, landing page or business site.
 ---
 
 # Elementor Native Website Builder
@@ -32,6 +32,15 @@ or repair mobile layout afterwards.
 7. **Never invent facts.** No fake reviews, ratings, prices, results or
    client logos. Use only facts the user gave; mark anything missing clearly
    in your final report instead of inventing it.
+8. **Readable for every age.** All small/body text — paragraphs, div text,
+   spans, list items, card descriptions, menu items, button labels, footer
+   text, form labels — is **above 16px at every device width** (17–18px
+   standard). A child and an elderly visitor must both read it without
+   zooming or squinting. Heading sizes (H1–H6) are free — scale them for
+   design impact — but body text never drops to 16px or below.
+9. **Eye-comfortable colors only.** Color combinations must feel calm and
+   comfortable, never harsh, vibrating or irritating to look at. If a
+   combination makes eyes strain, it is wrong even if it looks bold.
 
 ## Allowed native widgets (Elementor core)
 
@@ -63,12 +72,52 @@ Ask only for what is truly missing; do not stall the build with a long form.
 In Elementor Site Settings / Theme Style, define:
 - Global colors: Primary, Secondary, Text, Accent, plus 1–2 background tones.
   One primary + one accent; neutrals do most of the work. Check contrast.
-- Global fonts: one heading font, one body font. Type scale — H1 44–56px
-  desktop, H2 32–40px, H3 20–24px, body 16–18px, with tablet/mobile sizes set
-  for each (see Responsive system).
+  Follow the Color comfort system below — calm, eye-friendly combinations.
+- Global fonts: one heading font, one body font. Heading sizes are free
+  (H1 44–56px desktop is a good start, scale to the design), but **all body
+  text (p, div, span, lists, cards, menus, buttons, footer) stays above
+  16px — 17–18px — on desktop, tablet AND mobile**, with line height
+  1.6–1.75 so elderly and young readers both read comfortably.
 - Container width 1140–1200px, section padding 80–100px desktop /
   60px tablet / 40–50px mobile, consistent card radius (12–16px),
   one button style used everywhere.
+
+### Typography & color comfort system
+**Font sizes:**
+- Body text (p, div, span, li, card text, menu, button, footer, form
+  labels, captions): **17–18px everywhere, never 16px or below**, on
+  desktop, tablet and mobile. Small print is not an excuse — if it is
+  worth showing, it is worth reading comfortably.
+- Line height 1.6–1.75 for body text; letter spacing normal; short
+  paragraphs (2–3 lines) with space between them.
+- Headings H1–H6: free sizing for design hierarchy — big hero headings,
+  clear section titles — as long as they stay readable and never overflow
+  on mobile.
+- Choose clean, highly legible fonts. Avoid thin/light font weights for
+  body text (minimum regular 400, prefer 400–500); thin text at small size
+  is the first thing elderly eyes cannot read.
+
+**Color combinations — comfort first:**
+- Body text: soft dark (dark grey / deep navy-charcoal, e.g. #1F2937 to
+  #374151 range) on white or warm off-white (#FFFFFF / #FAF9F6). Never
+  pure black on pure white for long text — soften one side.
+- Contrast must be strong enough to read easily (aim WCAG AA, 4.5:1+ for
+  body text) but achieved with calm colors, not neon or saturated clashes.
+- Forbidden combinations: red on green, blue on red, yellow text on white,
+  neon on black, saturated purple on saturated orange, light grey text on
+  white, white text on light/pastel backgrounds. If two colors vibrate
+  against each other, change one.
+- Accent color is for buttons, links and highlights only — large areas
+  stay neutral so eyes can rest. Alternate section backgrounds gently
+  (white ↔ very light tint of the primary), never harsh color blocks
+  back to back.
+- Dark sections: deep, muted tones (dark navy, deep green, charcoal) with
+  off-white text — never pure black background with pure white text for
+  long reading.
+- Buttons: one clear primary color with white/off-white text, checked for
+  contrast; hover state slightly darker, not a different hue family.
+- Test every combination by the comfort question: "Could an elderly
+  visitor read this for two minutes without eye strain?" If not, fix it.
 
 ### 3. Plan the page structure
 Default business homepage order — adapt to the business, keep the logic:
@@ -112,8 +161,10 @@ mobile (≤767px). For every section set, per device:
 - **Layout:** multi-column rows become 2 columns on tablet, 1 column on
   mobile (services/testimonials may stay 2-up on tablet). Use container
   direction/wrap and column widths — never fixed pixel widths that overflow.
-- **Typography:** H1 ≈ 44–56 / 36–42 / 30–34px; H2 ≈ 32–40 / 28–32 / 24–28px;
-  body 16–18 / 16 / 15–16px. Line height 1.2 headings, 1.6 body.
+- **Typography:** Headings scale freely per device (e.g. H1 ≈ 44–56 /
+  36–42 / 30–34px); **body text stays 17–18px at every width, never 16px
+  or below** — mobile is where small text hurts most, so it never shrinks
+  there. Line height 1.2 headings, 1.6–1.75 body.
 - **Spacing:** section padding 80–100 / 60 / 40–50px; gaps shrink on mobile;
   no element touches the screen edge (min 20px side padding on mobile).
 - **Buttons:** full-width or comfortably tappable on mobile (min 48px tall),
@@ -167,6 +218,10 @@ headings naturally; FAQ answers short and direct. Design and SEO are one job.
 - [ ] Spelling checked in all visible text
 - [ ] One H1; heading order logical; numbers are not headings
 - [ ] Colors/fonts consistent with the global design system
+- [ ] Every body text element (p, div, span, menu, button, footer) above
+      16px on desktop, tablet and mobile — checked, not assumed
+- [ ] Every color combination passes the comfort test: no vibrating
+      clashes, no light-grey-on-white, no eye strain for elderly readers
 - [ ] No HTML widget, no custom CSS/JS, no third-party widgets anywhere
 - [ ] Page loads fast on mobile: images compressed, no oversized hero file
 
